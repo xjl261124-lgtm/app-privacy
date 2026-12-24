@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MemePet</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.7; max-width: 780px; margin: 40px auto; padding: 0 20px; color: #1f2328; background: #ffffff; }
+    h1 { font-size: 1.6rem; border-bottom: 1px solid #d0d7de; padding-bottom: 10px; }
+    h2 { font-size: 1.15rem; margin-top: 28px; color: #0969da; }
+    .card { background: #f6f8fa; border: 1px solid #d0d7de; border-radius: 8px; padding: 14px 18px; margin: 16px 0; }
+    code { background: #eff1f3; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — MemePet</h1>
+  <p>Last Updated: December 24, 2026 &middot; Publisher: <strong>X-fn</strong></p>
+
+  <div class="card">
+    <strong>Summary:</strong> <strong>MemePet</strong> is a desktop pet physics playground and local AI agent notifier. Your imported images, pet settings, and activity all stay <strong>100% on your device</strong>. MemePet has no accounts, no cloud service, no analytics, and no telemetry.
+  </div>
+
+  <h2>1. Local-First Processing</h2>
+  <p>Image import (background removal, cropping, size normalization), animation, physics simulation, pet configuration, and the local library are processed entirely in your device's memory and stored only in the application's local storage on your PC. Nothing is uploaded anywhere.</p>
+
+  <h2>2. Local Network Listener (AI Agent Hook)</h2>
+  <p>MemePet includes an optional local notification endpoint that listens on the loopback interface only (<code>http://127.0.0.1:47891</code>). It accepts small JSON messages such as <code>{"state":"thinking"}</code> from tools you run yourself (for example Claude Code hooks, PowerShell scripts, or editor tasks) so your pets can react. This listener is bound to <code>127.0.0.1</code>, is never exposed to the internet, does not log or persist received messages, and can be ignored entirely if you do not use the feature.</p>
+
+  <h2>3. Reading Window Layout Data</h2>
+  <p>To let pets walk on top of your open windows and the taskbar, MemePet reads window rectangles, window titles and the foreground window state from the Windows API on your device. This information is used only in real time for rendering and is never stored or transmitted. MemePet does not read the contents of your windows, keystrokes, clipboard, or screen.</p>
+
+  <h2>4. No Network Access, No Telemetry</h2>
+  <p>MemePet contains no advertisements, no analytics SDKs, no crash reporting, and no tracking. Open-source assets and licenses are documented in <code>THIRD_PARTY_NOTICES.txt</code> bundled with the application.</p>
+
+  <h2>5. Contact</h2>
+  <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:x10262025@outlook.com">x10262025@outlook.com</a></p>
+</body>
+</html>
