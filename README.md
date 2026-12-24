@@ -8,6 +8,7 @@ Public GitHub Pages hosting English-only privacy policies for **X-fn** Microsoft
 - **PDF Merge & Split - Offline Organizer**: https://xjl261124-lgtm.github.io/app-privacy/PDFMergeSplit/
 - **AirPad - Phone Touchpad & PC Remote**: https://xjl261124-lgtm.github.io/app-privacy/AirPad/
 - **TrailFly - 3D GPS Trail Video Studio**: https://xjl261124-lgtm.github.io/app-privacy/TrailFly/
+- **MemePet - Desktop Pet Physics Playground**: https://xjl261124-lgtm.github.io/app-privacy/MemePet/
 
 ## Conventions
 
