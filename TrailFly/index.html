@@ -14,18 +14,18 @@
 </head>
 <body>
   <h1>Privacy Policy — TrailFly - 3D GPS Trail Video Studio</h1>
-  <p>Last Updated: December 24, 2026 &middot; Publisher: <strong>X-fn</strong></p>
+  <p>Last Updated: December 25, 2026 &middot; Publisher: <strong>X-fn</strong></p>
 
   <div class="card">
     <strong>Summary:</strong>
-    <strong>TrailFly</strong> processes your GPS tracks (<code>.gpx</code> / <code>.tcx</code>), photo EXIF metadata, and MP4/WebM video encoding <strong>100% locally on your device</strong>. Your files, routes, photos, and exported videos are never uploaded to any server, and we collect zero analytics or telemetry.
+    <strong>TrailFly</strong> processes your GPS tracks (<code>.gpx</code> / <code>.tcx</code> / <code>.fit</code> / <code>.kml</code>), photo EXIF metadata, and MP4/WebM video encoding <strong>100% locally on your device</strong>. Your files, routes, photos, and exported videos are never uploaded to any server, and we collect zero analytics or telemetry.
   </div>
 
   <h2>1. Local-First Processing</h2>
   <p>All route parsing, optional GCJ-02 coordinate correction, photo EXIF GPS/timestamp reading, 3D camera animation, and H.264/WebM video muxing run strictly inside your device's local memory and disk. TrailFly maintains no user accounts, no cloud storage, and no backend servers.</p>
 
   <h2>2. Outbound Network Requests (Map &amp; Elevation Tiles Only)</h2>
-  <p>TrailFly uses the <code>internetClient</code> capability solely to download public map styles, satellite/vector imagery, 3D terrain elevation tiles, and font glyphs required to render your selected map view (for example, OpenStreetMap / OpenFreeMap, AWS Terrarium / Mapterhorn DEM, NASA GIBS Blue/Black Marble, EOX Sentinel-2 cloudless, or Esri World Imagery). Standard HTTP tile requests carry only the geographic tile coordinates needed to render the viewport; your raw GPX/TCX files and photos are never sent in these requests.</p>
+  <p>TrailFly uses the <code>internetClient</code> capability solely to download public map styles, satellite/vector imagery, 3D terrain elevation tiles, and font glyphs required to render your selected map view (for example, OpenStreetMap / OpenFreeMap, AWS Terrarium / Mapterhorn DEM, NASA GIBS Blue/Black Marble, EOX Sentinel-2 cloudless, or Esri World Imagery). If you choose to configure your own commercial satellite API key (Mapbox, ArcGIS Platform, or MapTiler), that key is stored strictly locally on your device and sent only to the provider you selected. Standard HTTP tile requests carry only the geographic tile coordinates needed to render the viewport; your raw GPX/TCX/FIT/KML files and photos are never sent in these requests.</p>
 
   <h2>3. Zero Telemetry &amp; Third-Party Notices</h2>
   <p>TrailFly contains no advertisements, no analytics SDKs, no crash-reporting beacons, and no personal tracking. Open-source software licenses and map data attributions are documented in <code>THIRD_PARTY_NOTICES.txt</code> bundled with the application.</p>
